@@ -2,18 +2,20 @@
 <resources>
     <string name="app_name">3D Stereo Speaker</string>
     <string name="header_subtitle">आपके ऑडियो का छोटा डेमो</string>
-    <string name="demo_badge">●  APP-ONLY AUDIO DEMO</string>
-    <string name="hero_title">स्टीरियो स्पेस सुनें</string>
-    <string name="hero_description">बाएँ और दाएँ चैनल के बीच घूमता हुआ टेस्ट टोन। चलाने के लिए नीचे दबाएँ।</string>
-    <string name="status_off">डेमो बंद है</string>
-    <string name="status_on">डेमो चल रहा है</string>
-    <string name="turn_on">डेमो चालू करें</string>
-    <string name="turn_off">डेमो बंद करें</string>
+    <string name="demo_badge">●  DUAL SPEAKER ROUTE TEST</string>
+    <string name="hero_title">दोनों स्पीकर जाँचें</string>
+    <string name="hero_description">ऐप एक ही टेस्ट टोन को ऊपर के ईयरपीस और नीचे के स्पीकर पर अलग-अलग route करने की कोशिश करेगा। यह डिवाइस के audio policy पर निर्भर है।</string>
+    <string name="status_off">दोनों स्पीकर टेस्ट बंद है</string>
+    <string name="status_checking">दोनों audio routes जाँचे जा रहे हैं…</string>
+    <string name="status_on">दोनों स्पीकर पर audio route सक्रिय है</string>
+    <string name="turn_on">दोनों स्पीकर टेस्ट शुरू करें</string>
+    <string name="turn_off">टेस्ट बंद करें</string>
     <string name="section_title">जानने योग्य बातें</string>
-    <string name="info_title">यह डेमो क्या करता है?</string>
-    <string name="info_description">ऐप अपना कम आवाज़ वाला स्टीरियो टेस्ट टोन बनाता है, जिसमें बायाँ-दायाँ पैन और हल्का चैनल डिले है। आवाज़ Android के चुने हुए मीडिया आउटपुट पर चलती है।</string>
-    <string name="limits_title">दूसरे ऐप्स और फ़ोन स्पीकर</string>
-    <string name="limits_description">Android 11 दूसरे ऐप्स का ऑडियो बदलने या ईयरपीस और नीचे के स्पीकर को एक साथ चलाने की सामान्य अनुमति नहीं देता। इस ऐप का डेमो उन पर लागू नहीं होता।</string>
-    <string name="footer_note">सुनने का असर आपके डिवाइस और चुने हुए आउटपुट पर निर्भर करता है।</string>
-    <string name="audio_start_error">ऑडियो डेमो शुरू नहीं हो सका। मीडिया वॉल्यूम और ऑडियो आउटपुट जाँचें।</string>
+    <string name="info_title">ऐप क्या कोशिश करता है?</string>
+    <string name="info_description">दो स्थानीय audio tracks बनाकर एक को earpiece और दूसरे को नीचे के speaker पर भेजने का अनुरोध करता है। पुष्टि तभी दिखती है जब Android दोनों वास्तविक routes की रिपोर्ट करे।</string>
+    <string name="limits_title">डिवाइस की सीमा</string>
+    <string name="limits_description">Vivo/Android audio policy एक साथ दोनों built-in outputs रोक सकती है। ऐसी स्थिति में ऐप साफ़ बताएगा कि dual output उपलब्ध नहीं है; यह टेस्ट दूसरे ऐप्स का ऑडियो नहीं बदलता।</string>
+    <string name="footer_note">यह best-effort device test है—दोनों outputs चलना Vivo firmware के समर्थन पर निर्भर है।</string>
+    <string name="audio_start_error">ऑडियो टेस्ट शुरू नहीं हो सका। मीडिया वॉल्यूम और आउटपुट जाँचें।</string>
+    <string name="dual_route_unavailable">इस फ़ोन का Android audio system earpiece और नीचे के speaker को एक साथ route नहीं कर पा रहा।</string>
 </resources>
