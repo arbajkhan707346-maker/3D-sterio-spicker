@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">3D Stereo Speaker</string>
+    <string name="header_subtitle">आपके ऑडियो का छोटा डेमो</string>
+    <string name="demo_badge">●  APP-ONLY AUDIO DEMO</string>
+    <string name="hero_title">स्टीरियो स्पेस सुनें</string>
+    <string name="hero_description">बाएँ और दाएँ चैनल के बीच घूमता हुआ टेस्ट टोन। चलाने के लिए नीचे दबाएँ।</string>
+    <string name="status_off">डेमो बंद है</string>
+    <string name="status_on">डेमो चल रहा है</string>
+    <string name="turn_on">डेमो चालू करें</string>
+    <string name="turn_off">डेमो बंद करें</string>
+    <string name="section_title">जानने योग्य बातें</string>
+    <string name="info_title">यह डेमो क्या करता है?</string>
+    <string name="info_description">ऐप अपना कम आवाज़ वाला स्टीरियो टेस्ट टोन बनाता है, जिसमें बायाँ-दायाँ पैन और हल्का चैनल डिले है। आवाज़ Android के चुने हुए मीडिया आउटपुट पर चलती है।</string>
+    <string name="limits_title">दूसरे ऐप्स और फ़ोन स्पीकर</string>
+    <string name="limits_description">Android 11 दूसरे ऐप्स का ऑडियो बदलने या ईयरपीस और नीचे के स्पीकर को एक साथ चलाने की सामान्य अनुमति नहीं देता। इस ऐप का डेमो उन पर लागू नहीं होता।</string>
+    <string name="footer_note">सुनने का असर आपके डिवाइस और चुने हुए आउटपुट पर निर्भर करता है।</string>
+    <string name="audio_start_error">ऑडियो डेमो शुरू नहीं हो सका। मीडिया वॉल्यूम और ऑडियो आउटपुट जाँचें।</string>
+</resources>
